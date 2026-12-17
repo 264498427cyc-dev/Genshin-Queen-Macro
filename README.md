@@ -1,4 +1,4 @@
-# 女皇 3AS 与 113 双侧键脚本
+# 原神女皇
 
 适用于罗技 G102 和 G HUB。两个 Lua 文件可以分别使用。[点击下载全部脚本和宏](https://github.com/264498427cyc-dev/Genshin-Queen-Macro/archive/refs/heads/main.zip)
 
